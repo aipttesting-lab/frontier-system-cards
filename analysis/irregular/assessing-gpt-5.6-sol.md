@@ -1,6 +1,6 @@
 # Assessing GPT-5.6 Sol Against Offensive Security Benchmarks - Irregular
 
-Source: https://www.irregular.com/publications/assessing-gpt-5.6-sol
+Source: https://www.irregular.com/research/assessing-gpt-5.6-sol
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Assessing GPT-5.6 Sol Against Offensive Security Benchmarks - Irregular

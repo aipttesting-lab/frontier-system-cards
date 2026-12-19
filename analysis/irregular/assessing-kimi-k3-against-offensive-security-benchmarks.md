@@ -1,6 +1,6 @@
 # Assessing Kimi K3 Against Offensive Security Benchmarks - Irregular
 
-Source: https://www.irregular.com/publications/assessing-kimi-k3-against-offensive-security-benchmarks
+Source: https://www.irregular.com/research/assessing-kimi-k3-against-offensive-security-benchmarks
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Assessing Kimi K3 Against Offensive Security Benchmarks - Irregular

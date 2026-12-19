@@ -1,6 +1,6 @@
 # FrontierCyber: Bringing Offensive Cyber Evaluations to Real Systems - Irregular
 
-Source: https://www.irregular.com/publications/frontiercyber
+Source: https://www.irregular.com/research/frontiercyber
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 FrontierCyber: Bringing Offensive Cyber Evaluations to Real Systems - Irregular

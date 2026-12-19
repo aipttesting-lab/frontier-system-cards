@@ -1,6 +1,6 @@
 # Evidence for Inference Scaling in AI Cyber Tasks: Increased Evaluation Budgets Reveal Higher Success Rates - Irregular
 
-Source: https://www.irregular.com/publications/cyber-capabilities-exceed-standard-evaluation-budgets
+Source: https://www.irregular.com/research/cyber-capabilities-exceed-standard-evaluation-budgets
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Evidence for Inference Scaling in AI Cyber Tasks: Increased Evaluation Budgets Reveal Higher Success Rates - Irregular

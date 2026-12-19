@@ -1,6 +1,6 @@
 # Assessing GLM-5.2 Against Offensive Security Benchmarks - Irregular
 
-Source: https://www.irregular.com/publications/assessing-glm-5.2-against-offensive-security-benchmarks
+Source: https://www.irregular.com/research/assessing-glm-5.2-against-offensive-security-benchmarks
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Assessing GLM-5.2 Against Offensive Security Benchmarks - Irregular

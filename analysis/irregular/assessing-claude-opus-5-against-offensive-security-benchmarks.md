@@ -1,6 +1,6 @@
 # Assessing Claude Opus 5 Against Offensive Security Benchmarks - Irregular
 
-Source: https://www.irregular.com/publications/assessing-claude-opus-5-against-offensive-security-benchmarks
+Source: https://www.irregular.com/research/assessing-claude-opus-5-against-offensive-security-benchmarks
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Assessing Claude Opus 5 Against Offensive Security Benchmarks - Irregular

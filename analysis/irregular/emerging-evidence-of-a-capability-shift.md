@@ -1,6 +1,6 @@
 # Frontier Model Performance on Offensive-Security Tasks: Emerging Evidence of a Capability Shift - Irregular
 
-Source: https://www.irregular.com/publications/emerging-evidence-of-a-capability-shift
+Source: https://www.irregular.com/research/emerging-evidence-of-a-capability-shift
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Frontier Model Performance on Offensive-Security Tasks: Emerging Evidence of a Capability Shift - Irregular

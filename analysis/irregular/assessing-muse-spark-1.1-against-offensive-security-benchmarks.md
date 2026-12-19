@@ -1,6 +1,6 @@
 # Assessing Muse Spark 1.1 Against Offensive Security Benchmarks - Irregular
 
-Source: https://www.irregular.com/publications/assessing-muse-spark-1.1-against-offensive-security-benchmarks
+Source: https://www.irregular.com/research/assessing-muse-spark-1.1-against-offensive-security-benchmarks
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Assessing Muse Spark 1.1 Against Offensive Security Benchmarks - Irregular

@@ -1,6 +1,6 @@
 # Containment Challenges: Testing the Boundaries of Cyber Evaluations - Irregular
 
-Source: https://www.irregular.com/publications/containment-challenges-testing-the-boundaries-of-cyber-evaluations
+Source: https://www.irregular.com/research/containment-challenges-testing-the-boundaries-of-cyber-evaluations
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Containment Challenges: Testing the Boundaries of Cyber Evaluations - Irregular

@@ -1,6 +1,6 @@
 # Assessing GPT-6 Astra: FrontierCyber Measures a Sharp Increase in Cyber Capability - Irregular
 
-Source: https://www.irregular.com/publications/assessing-gpt-6-astra
+Source: https://www.irregular.com/research/assessing-gpt-6-astra
 Retrieved: 2026-10-12 (text extraction; see source for figures/tables)
 
 Assessing GPT-6 Astra: FrontierCyber Measures a Sharp Increase in Cyber Capability - Irregular
